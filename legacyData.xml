@@ -1,0 +1,11 @@
+<ENVELOPE>
+    <BODY>
+        <CUSTOMERDATA>
+            <NAME>Ramesh Kumar</NAME>
+            <CARDNUM>JSJ77321</CARDNUM>
+            <PHONE>9876543210</PHONE>
+            <LOYALTYPOINTS>450</LOYALTYPOINTS>
+            <TIER>Silver</TIER>
+        </CUSTOMERDATA>
+    </BODY>
+</ENVELOPE>
